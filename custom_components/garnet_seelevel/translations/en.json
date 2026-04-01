@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Garnet SeeLevel",
+        "description": "Select the Garnet coach to monitor.",
+        "data": {
+          "coach_id": "Coach ID"
+        }
+      },
+      "bluetooth_confirm": {
+        "title": "Garnet SeeLevel",
+        "description": "Confirm setup of Garnet coach {name}."
+      }
+    },
+    "abort": {
+      "already_configured": "This coach is already configured.",
+      "no_devices_found": "No Garnet SeeLevel devices found nearby.",
+      "not_garnet_device": "Not a Garnet SeeLevel device.",
+      "device_not_found": "Selected device is no longer available."
+    }
+  }
+}
